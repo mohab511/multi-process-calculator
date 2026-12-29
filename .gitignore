@@ -1,0 +1,10 @@
+calculator
+add
+sub
+mul
+negate
+*.o
+*.out
+*.exe
+.DS_Store
+Thumbs.db
